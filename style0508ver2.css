@@ -1,0 +1,31 @@
+@font-face {
+    font-family: 'Shunpu';
+    src: url('https://cdn.jsdelivr.net/gh/M-max1116/font1@main/Ver1.01_Shunpu_Regular.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Kanji_yutsudu';
+    src: url('https://cdn.jsdelivr.net/gh/M-max1116/FONT2@main/Kanji_yutsudu-Regular.woff2') format('woff2');
+}
+
+/* 小宮本文 */
+.kmy {
+    font-family: 'Shunpu', serif !important;
+    font-size: 18px;
+    line-height: 1.85;
+    letter-spacing: 0.06em;
+    margin: 2px 0 !important;
+}
+
+/* トガシ本文 */
+.tgs {
+    font-family: 'Kanji_yutsudu', sans-serif !important;
+}
+
+#postList a,
+#postList .name,
+#postList .time {
+    font-family: 'Shunpu', serif !important;
+    font-size: 20px;
+    font-weight: 500;
+}
